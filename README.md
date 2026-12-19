@@ -13,7 +13,7 @@ The system integrates Slack and Telegram as user-facing platforms, uses AI Agent
 
 The complete project documentation covers the system architecture, multimodal input processing, AI Agent workflows, nutrition data extraction, Airtable integration, and application outputs.
 
-**[View Complete Food Tracker AI Agent Documentation (PDF)](./pdf_documentation/food_tracker_ai_agent_project_documentation.pdf)**
+**[View Complete Food Tracker AI Agent Documentation (PDF)](./pdf_documentation/project_documentation.pdf)**
 
 The document includes the overall workflow diagrams, Slack and Telegram execution evidence, image-processing examples, Google Drive uploads, and Airtable nutrition records.
 
